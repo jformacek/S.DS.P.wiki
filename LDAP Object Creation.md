@@ -1,4 +1,14 @@
 # Creation of LDAP objects
+Code samples below show how to create new objects in LDAP directory. It's actually pretty straghtforward:
+- Create PSCustom object that contains necessary properties:
+    - distinguished name
+    - object class
+    - other mandatory properties required by object class (such as sAMAccountName and password when you create enabled user account in AD)
+    - optional properties
+- Create LDAP connection if not already created
+- call Add-LdapObject, passing PSCustomObject created above as parameter
+
+## Create user account in AD
 ```powershell
 #password manipulation requires secure connection. 
 #Use one of supported encryption types to protect transmission channel
