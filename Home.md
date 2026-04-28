@@ -7,6 +7,7 @@ This wiki provides documentation of capabilities of module and code samples
 [Creation of LDAP objects](https://github.com/jformacek/S.DS.P/wiki/LDAP%20Object%20Creation)  
 [Modifications of LDAP objects](https://github.com/jformacek/S.DS.P/wiki/LDAP%20Object%20Modifications)  
 [Deletion of LDAP objects](https://github.com/jformacek/S.DS.P/wiki/LDAP%20Object%20Deletion)  
+[Other examples](https://github.com/jformacek/S.DS.P/wiki/Specials)  
 
 
 
